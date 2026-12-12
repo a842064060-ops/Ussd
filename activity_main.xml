@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0B1F3A">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Comandos USSD"
+            android:textColor="#FFFFFF"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="Cada comando pede confirmação antes de discar. Só use para consultas."
+            android:textColor="#B0C4DE"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/botaoSaldoMpesa"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Saldo M-Pesa" />
+
+        <Button
+            android:id="@+id/botaoSaldoEmola"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Saldo E-Mola" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="COMANDO MANUAL"
+            android:textColor="#B0C4DE"
+            android:textSize="11sp" />
+
+        <EditText
+            android:id="@+id/campoComando"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:hint="Ex: *162#*7*2*1024"
+            android:inputType="text"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#7F93B0" />
+
+        <Button
+            android:id="@+id/botaoExecutar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Executar comando" />
+
+        <TextView
+            android:id="@+id/textoStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:textColor="#F39C12"
+            android:textSize="13sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="RESPOSTAS DA OPERADORA"
+            android:textColor="#B0C4DE"
+            android:textSize="11sp" />
+
+        <TextView
+            android:id="@+id/textoResposta"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:minHeight="100dp"
+            android:padding="14dp"
+            android:background="#1E3A5F"
+            android:text="Nenhum comando executado ainda."
+            android:textColor="#FFFFFF"
+            android:textSize="15sp" />
+
+    </LinearLayout>
+</ScrollView>
